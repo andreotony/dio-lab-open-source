@@ -88,6 +88,34 @@ Após criar o seu Pull Request, nossa automação irá validar a sua submissão.
 | `refactor`     | Realiza mudanças no código que não alteram a funcionalidade.         | `refactor: refactor at CLASSNAME`
 | `test`         | Adiciona ou modifica testes no projeto.                              | `test: add unit test for UserService`
 
+## Erros Comuns e Como Resolver
+
+Para facilitar sua contribuição, reunimos alguns erros frequentes e como resolvê-los:
+
+- **Nome da branch incorreto**  
+  ➡️ Utilize sempre o padrão:  
+  ```bash
+  git checkout -b feat/community/SEU_USERNAME
+PR rejeitado por modificar arquivos errados
+➡️ Seu Pull Request deve alterar apenas o arquivo community/SEU_USERNAME.md.
+
+Problema com letras maiúsculas/minúsculas no nome do arquivo
+➡️ O nome deve ser exatamente igual ao seu usuário no GitHub (case-sensitive).
+
+Conflito de merge com a branch main
+➡️ Antes de enviar seu PR, atualize sua branch:
+
+git pull origin main
+
+Erro ao fazer git push
+➡️ Certifique-se de ter adicionado e feito commit dos arquivos antes:
+
+git add community/SEU_USERNAME.md
+git commit -m "feat: add SEU_USERNAME profile"
+git push origin feat/community/SEU_USERNAME
+
+
+
 
 ## Referências
 - [ANGULAR. Contributing to Angular](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md)
